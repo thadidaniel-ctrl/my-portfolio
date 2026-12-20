@@ -124,12 +124,10 @@ export function Hero() {
 
           <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
             <a
-              href="https://llm-learn-pipeline.vercel.app"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#projects"
               className="inline-flex items-center gap-2 text-sm font-semibold text-primary underline decoration-primary/40 underline-offset-4 transition-colors hover:decoration-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
-              Open project <ArrowUpRight size={15} aria-hidden="true" />
+              Project details <ArrowUpRight size={15} aria-hidden="true" />
             </a>
             <a
               href="https://github.com/thadidaniel-ctrl/LLM-LEARN-PIPELINE"

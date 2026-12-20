@@ -16,10 +16,9 @@ export const projects: Project[] = [
     name: 'LLM Learn Pipeline',
     description: 'An educational resource that explains how Large Language Models and tokens work.',
     longDescription:
-      'A hands-on exploration of LLM internals focused on tokenization and how language models process text. Built as a self-directed AI learning project and deployed to Vercel, it serves as an accessible entry point for anyone wanting to understand the mechanics behind modern LLMs.',
-    tech: ['Large Language Models', 'Tokenization', 'AI Fundamentals', 'Vercel'],
+      'A hands-on exploration of LLM internals focused on tokenization and how language models process text. A self-directed AI learning project that serves as an accessible entry point to understanding the mechanics behind modern LLMs.',
+    tech: ['Large Language Models', 'Tokenization', 'AI Fundamentals'],
     github: 'https://github.com/thadidaniel-ctrl/LLM-LEARN-PIPELINE',
-    live: 'https://llm-learn-pipeline.vercel.app',
     featured: true,
     status: 'completed',
   },

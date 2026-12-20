@@ -59,7 +59,7 @@ export function GitHubActivity() {
                 </CardHeader>
                 <CardContent className="space-y-3">
                   {[
-                    { name: 'LLM-LEARN-PIPELINE', slug: 'LLM-LEARN-PIPELINE', desc: 'How LLMs and tokens work', live: 'https://llm-learn-pipeline.vercel.app' },
+                    { name: 'LLM-LEARN-PIPELINE', slug: 'LLM-LEARN-PIPELINE', desc: 'How LLMs and tokens work' },
                     { name: 'digital-detective-8083', slug: 'digital-detective-8083', desc: 'Computer fundamentals, OS, Git, networking' },
                     { name: 'SimpleDungeonCrawl', slug: 'SimpleDungeonCrawl', desc: 'C++ dungeon crawl project' },
                     { name: 'python-libs-13b', slug: 'python-libs-13b', desc: 'Python standard library practice' },
@@ -79,16 +79,6 @@ export function GitHubActivity() {
                           <div className="text-xs text-muted-foreground">{repo.desc}</div>
                         </div>
                       </a>
-                      {repo.live && (
-                        <a
-                          href={repo.live}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="ml-14 inline-block pb-3 text-xs text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                        >
-                          Visit live demo
-                        </a>
-                      )}
                     </div>
                   ))}
                 </CardContent>
