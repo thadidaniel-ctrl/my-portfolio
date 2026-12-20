@@ -8,7 +8,7 @@ const interactiveSelector = [
 
 export function installClickSound() {
   const clickSound = new Audio(
-    `${import.meta.env.BASE_URL}sounds/ui-button-click-147358.mp3`,
+    `${import.meta.env.BASE_URL}sounds/computer-mouse-click-352734.mp3`,
   );
   clickSound.preload = 'auto';
   clickSound.volume = 0.25;
@@ -28,6 +28,6 @@ export function installClickSound() {
     });
   };
 
-  document.addEventListener('click', handleClick);
-  return () => document.removeEventListener('click', handleClick);
+  document.addEventListener('click', handleClick, true);
+  return () => document.removeEventListener('click', handleClick, true);
 }
