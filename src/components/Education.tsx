@@ -1,11 +1,21 @@
 import { motion } from 'framer-motion';
-import { GraduationCap, Award, Trophy, CheckCircle2 } from 'lucide-react';
+import { GraduationCap, Award, Trophy, CheckCircle2, Laptop, Certificate } from 'lucide-react';
 import { Section, SectionContainer, SectionHeader } from '@/components/ui/Section';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
 
 const education = [
   {
     icon: GraduationCap,
+    title: 'B.Tech Computer Science',
+    institution: 'Newton School of Technology',
+    period: 'Jan 2026 – Present',
+    details: [
+      'Bengaluru, Karnataka, India',
+      'Focus on AI, software development, and systems engineering',
+    ],
+  },
+  {
+    icon: Laptop,
     title: 'Self-Directed AI & Systems Learning',
     institution: 'Independent Study',
     period: 'Ongoing',
@@ -29,6 +39,12 @@ const achievements = [
     title: 'GitHub Quickdraw',
     description: 'Opened a pull request quickly after an issue was created.',
     category: 'Open Source',
+  },
+  {
+    icon: Certificate,
+    title: 'Creating a Free Business Page with Blogger',
+    description: 'Coursera certification (credential 4CZDK18G77GC), July 2026.',
+    category: 'Certification',
   },
   {
     icon: CheckCircle2,
@@ -102,7 +118,7 @@ export function Education() {
                 <CardHeader>
                   <CardTitle>Certifications & Milestones</CardTitle>
                   <p className="text-sm text-muted-foreground">
-                    Verified recognition from public profiles. Degree and institution details not publicly available on LinkedIn (profile requires login).
+                    Verified from LinkedIn profile and Coursera credential record.
                   </p>
                 </CardHeader>
                 <CardContent className="space-y-4">
