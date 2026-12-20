@@ -36,3 +36,6 @@ node_modules/.tmp
 
 # Vite
 vite.config.user.ts
+
+# Local Agent Manager state
+.kilo/agent-manager.json
