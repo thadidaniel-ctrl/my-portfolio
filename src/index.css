@@ -83,7 +83,7 @@
   content: '';
   position: absolute;
   inset: 4rem 0 0;
-  opacity: 0.42;
+  opacity: 0.14;
   pointer-events: none;
   background-image:
     linear-gradient(to right, rgb(var(--border) / 0.38) 1px, transparent 1px),
