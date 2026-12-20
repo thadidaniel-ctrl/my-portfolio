@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-[calc(100svh-4rem)] items-center overflow-hidden border-b border-border py-20"
+      className="relative flex min-h-[calc(100svh-4rem)] items-center overflow-hidden py-20"
     >
       <div className="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-14 px-6 md:px-10 lg:grid-cols-[1fr_0.82fr] lg:gap-16">
         <div className="max-w-2xl">
@@ -85,38 +85,41 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65, delay: 0.18 }}
           aria-label="Featured project: LLM Learn Pipeline"
-          className="relative overflow-hidden rounded-xl border border-primary/20 bg-primary p-6 text-primary-foreground shadow-xl shadow-primary/10 sm:p-8"
+          className="relative overflow-hidden rounded-xl border border-border bg-card p-6 text-card-foreground shadow-lg shadow-primary/5 sm:p-8"
         >
-          <div className="mb-10 flex items-center justify-between gap-4 border-b border-primary-foreground/20 pb-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] opacity-75">
-              Featured project
+          <div className="mb-8 flex items-center justify-between gap-4 border-b border-border pb-4">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+              Project spotlight
             </p>
-            <span className="font-mono text-xs opacity-70">01 / 03</span>
+            <span className="h-2 w-2 rounded-full bg-primary" aria-label="Project available" />
           </div>
 
-          <p className="mb-2 text-sm opacity-75">A visual introduction to</p>
-          <h2 className="mb-3 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
-            How language models read
+          <p className="mb-2 text-sm text-muted-foreground">Interactive learning project</p>
+          <h2 className="mb-3 text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
+            LLM Learn Pipeline
           </h2>
-          <p className="max-w-sm text-sm leading-6 opacity-80">
-            LLM Learn Pipeline makes tokenization and embeddings easier to explore.
+          <p className="max-w-sm text-sm leading-6 text-muted-foreground">
+            A hands-on guide to tokenization and embeddings, built to make language model concepts easier to explore.
           </p>
 
-          <div className="mt-8 rounded-lg border border-primary-foreground/20 bg-primary-foreground/10 p-4">
-            <p className="mb-3 font-mono text-xs uppercase tracking-wider opacity-70">
-              From a sentence…
-            </p>
-            <p className="mb-4 text-sm">“Words become useful representations.”</p>
-            <div className="flex flex-wrap gap-2" aria-label="Example word tokens">
-              {['Words', 'become', 'useful', 'representations'].map((token) => (
+          <div className="mt-8 grid grid-cols-3 gap-2" aria-label="Project concepts">
+            {[
+              ['01', 'Text'],
+              ['02', 'Tokens'],
+              ['03', 'Embeddings'],
+            ].map(([number, concept]) => (
+              <div
+                key={number}
+                className="min-w-0 rounded-md border border-border bg-background/70 px-3 py-3"
+              >
+                <span className="mb-2 block font-mono text-[10px] text-muted-foreground">{number}</span>
                 <span
-                  key={token}
-                  className="rounded border border-primary-foreground/25 px-2 py-1 font-mono text-xs"
+                  className="block break-words text-[11px] font-medium leading-4 text-foreground sm:text-sm sm:leading-5"
                 >
-                  {token}
+                  {concept}
                 </span>
-              ))}
-            </div>
+              </div>
+            ))}
           </div>
 
           <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
@@ -124,7 +127,7 @@ export function Hero() {
               href="https://llm-learn-pipeline.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-semibold underline decoration-primary-foreground/40 underline-offset-4 transition-colors hover:decoration-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-foreground"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-primary underline decoration-primary/40 underline-offset-4 transition-colors hover:decoration-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               Open project <ArrowUpRight size={15} aria-hidden="true" />
             </a>
@@ -132,7 +135,7 @@ export function Hero() {
               href="https://github.com/thadidaniel-ctrl/LLM-LEARN-PIPELINE"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm opacity-75 transition-opacity hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-foreground"
+              className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               Source code
             </a>

@@ -28,7 +28,7 @@ const aboutItems = [
 export function About() {
   return (
     <section id="about" aria-labelledby="about-heading">
-      <Section>
+      <Section className="bg-secondary/15">
         <SectionContainer>
           <SectionHeader
             title="About Me"
@@ -41,24 +41,26 @@ export function About() {
               viewport={{ once: true }}
               className="relative"
             >
-              <div className="absolute -inset-1 bg-gradient-to-r from-primary via-indigo-500 to-purple-600 rounded-2xl blur opacity-25 animate-blur" />
-              <div className="relative rounded-2xl bg-card border border-border p-1">
-                <div className="rounded-xl bg-background border border-border p-8">
+              <div className="relative rounded-xl border border-border bg-card p-1 shadow-sm">
+                <div className="rounded-lg bg-background p-6 md:p-8">
                   <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
-                      <Code className="w-6 h-6" />
+                    <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-primary text-primary-foreground">
+                      <Code className="h-6 w-6" aria-hidden="true" />
                     </div>
-                    <h3 className="text-xl font-semibold text-foreground">Daniel.</h3>
+                    <div>
+                      <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">A little about me</p>
+                      <h3 className="text-xl font-semibold text-foreground">Daniel.</h3>
+                    </div>
                   </div>
                   <p className="text-muted-foreground text-sm leading-relaxed mb-6">
                     Aspiring AI Engineer, Software Developer, and Open-Source Contributor based in Bengaluru.
                   </p>
-                  <div className="grid grid-cols-2 gap-4">
-                    <div className="p-4 rounded-lg border border-border bg-secondary/50">
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="p-4 rounded-lg border border-border bg-secondary/20">
                       <div className="text-primary text-sm font-medium">Open Source</div>
                       <div className="text-xs text-muted-foreground">Pull Shark ×2 · Quickdraw</div>
                     </div>
-                    <div className="p-4 rounded-lg border border-border bg-secondary/50">
+                    <div className="p-4 rounded-lg border border-border bg-secondary/20">
                       <div className="text-primary text-sm font-medium">Location</div>
                       <div className="text-xs text-muted-foreground">Bengaluru, India</div>
                     </div>
@@ -75,7 +77,7 @@ export function About() {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.15 }}
-                  className="flex items-start gap-4 p-6 rounded-xl border border-border bg-card hover:bg-card/80 transition-colors"
+                  className="flex items-start gap-4 rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/40 md:p-6"
                 >
                   <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
                     <item.icon className="w-5 h-5" />

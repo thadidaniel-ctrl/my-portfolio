@@ -2,7 +2,7 @@ import { cn } from '@/lib/utils';
 
 export function Section({ children, className }: { children: React.ReactNode; className?: string }) {
   return (
-    <section className={cn('relative py-20 px-4 overflow-hidden', className)}>{children}</section>
+    <section className={cn('relative scroll-mt-20 border-t border-border/60 py-16 px-4 md:py-24 overflow-hidden', className)}>{children}</section>
   );
 }
 
@@ -22,9 +22,9 @@ export function SectionHeader({
   className?: string;
 }) {
   return (
-    <div className={cn('text-center max-w-2xl mx-auto mb-16', className)}>
-      <h2 className="text-3xl font-display font-bold tracking-tight text-foreground mb-4">{title}</h2>
-      {description && <p className="text-muted-foreground text-lg">{description}</p>}
+    <div className={cn('max-w-3xl mb-10 md:mb-12', className)}>
+      <h2 className="text-3xl font-display font-semibold tracking-tight text-foreground mb-3 md:text-4xl">{title}</h2>
+      {description && <p className="max-w-2xl text-muted-foreground text-base leading-7 md:text-lg">{description}</p>}
     </div>
   );
 }

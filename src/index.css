@@ -4,19 +4,19 @@
 
 @layer base {
   :root {
-    --background: 255 219 187;
+    --background: 250 247 242;
     --foreground: 102 73 48;
-    --card: 255 219 187;
+    --card: 255 252 247;
     --card-foreground: 102 73 48;
-    --popover: 255 219 187;
+    --popover: 255 252 247;
     --popover-foreground: 102 73 48;
     --primary: 102 73 48;
     --primary-foreground: 255 219 187;
     --secondary: 204 190 177;
     --secondary-foreground: 102 73 48;
-    --muted: 204 190 177;
+    --muted: 242 236 228;
     --muted-foreground: 102 73 48;
-    --accent: 204 190 177;
+    --accent: 255 219 187;
     --accent-foreground: 102 73 48;
     --destructive: 185 55 55;
     --destructive-foreground: 255 255 255;
@@ -32,17 +32,17 @@
   }
 
   .dark {
-    --background: 102 73 48;
+    --background: 68 49 30;
     --foreground: 255 219 187;
     --card: 102 73 48;
     --card-foreground: 255 219 187;
     --popover: 102 73 48;
     --popover-foreground: 255 219 187;
     --primary: 255 219 187;
-    --primary-foreground: 102 73 48;
-    --secondary: 102 73 48;
+    --primary-foreground: 68 49 30;
+    --secondary: 68 49 30;
     --secondary-foreground: 255 219 187;
-    --muted: 102 73 48;
+    --muted: 68 49 30;
     --muted-foreground: 204 190 177;
     --accent: 204 190 177;
     --accent-foreground: 102 73 48;
@@ -64,6 +64,7 @@
   }
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
   }
   a,
   button,
@@ -77,19 +78,6 @@
   .text-balance {
     text-wrap: balance;
   }
-}
-
-#hero::before {
-  content: '';
-  position: absolute;
-  inset: 4rem 0 0;
-  opacity: 0.14;
-  pointer-events: none;
-  background-image:
-    linear-gradient(to right, rgb(var(--border) / 0.38) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(var(--border) / 0.38) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: linear-gradient(to bottom, transparent 3%, black 24%, transparent 92%);
 }
 
 @media (prefers-reduced-motion: reduce) {

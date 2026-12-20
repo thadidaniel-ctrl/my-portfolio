@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { ThemeProvider, useTheme } from '@/hooks/useTheme';
+import { ThemeProvider } from '@/hooks/ThemeProvider';
+import { useTheme } from '@/hooks/useTheme';
 import { Navigation } from '@/components/Navigation';
 import { MobileMenu } from '@/components/Navigation';
 import { Hero } from '@/components/Hero';

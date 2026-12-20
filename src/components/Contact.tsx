@@ -107,7 +107,7 @@ export function Contact() {
               <Card className="bg-primary text-primary-foreground border-primary">
                 <CardHeader>
                   <CardTitle className="text-primary-foreground">Available for Opportunities</CardTitle>
-                  <p className="text-primary/60 text-sm">
+                  <p className="text-primary-foreground/80 text-sm">
                     Open to internships, entry-level roles, and collaboration on open-source and AI projects.
                   </p>
                 </CardHeader>
