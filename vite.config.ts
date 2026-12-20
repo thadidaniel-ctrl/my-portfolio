@@ -10,4 +10,14 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
+  server: {
+    host: true,      // bind 0.0.0.0 so "Go Live" / port forwarding can reach it
+    port: 5173,
+    strictPort: true,
+  },
+  preview: {
+    host: true,      // bind 0.0.0.0 for preview/forwarding
+    port: 4173,
+    strictPort: true,
+  },
 })
