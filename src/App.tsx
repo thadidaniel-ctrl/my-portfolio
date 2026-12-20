@@ -29,7 +29,7 @@ function Portfolio() {
       <Navigation isOpen={isMenuOpen} setIsOpen={setIsMenuOpen} />
       <MobileMenu isOpen={isMenuOpen} setIsOpen={setIsMenuOpen} />
 
-      <main>
+      <main id="main-content">
         <Hero />
         <About />
         <Skills />
@@ -55,6 +55,39 @@ function Portfolio() {
           </p>
         </div>
       </footer>
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Person',
+            name: 'Thadi Daniel Ratan Babu',
+            alternateName: 'Daniel',
+            url: 'https://daniel-portfolio.vercel.app',
+            image: 'https://daniel-portfolio.vercel.app/og-image.png',
+            jobTitle: 'Aspiring AI Engineer | Software Developer | Open-Source Contributor',
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: 'Bengaluru',
+              addressRegion: 'Karnataka',
+              addressCountry: 'IN',
+            },
+            knowsAbout: [
+              'Artificial Intelligence',
+              'Machine Learning',
+              'Large Language Models',
+              'Software Development',
+              'Python',
+              'TypeScript',
+              'JavaScript',
+              'Open Source',
+              'Git',
+            ],
+            sameAs: ['https://github.com/thadidaniel-ctrl', 'https://www.linkedin.com/in/thadi-daniel-ratan-babu-a6b770420/'],
+          }),
+        }}
+      />
     </div>
   );
 }
