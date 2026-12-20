@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 244 244 238;
+    --foreground: 24 27 23;
+    --card: 252 252 247;
+    --card-foreground: 24 27 23;
+    --popover: 252 252 247;
+    --popover-foreground: 24 27 23;
+    --primary: 82 112 91;
+    --primary-foreground: 255 255 250;
+    --secondary: 232 232 222;
+    --secondary-foreground: 24 27 23;
+    --muted: 236 236 227;
+    --muted-foreground: 105 108 99;
+    --accent: 225 231 218;
+    --accent-foreground: 24 27 23;
+    --destructive: 185 55 55;
+    --destructive-foreground: 255 255 255;
+    --border: 211 213 202;
+    --input: 211 213 202;
+    --ring: 82 112 91;
+
+    --radius: 0.75rem;
+
+    --font-sans: Inter;
+    --font-display: Inter;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  .dark {
+    --background: 17 19 16;
+    --foreground: 238 239 232;
+    --card: 23 26 21;
+    --card-foreground: 238 239 232;
+    --popover: 23 26 21;
+    --popover-foreground: 238 239 232;
+    --primary: 191 215 129;
+    --primary-foreground: 24 27 20;
+    --secondary: 31 34 28;
+    --secondary-foreground: 238 239 232;
+    --muted: 32 35 29;
+    --muted-foreground: 166 169 158;
+    --accent: 40 44 35;
+    --accent-foreground: 238 239 232;
+    --destructive: 239 125 125;
+    --destructive-foreground: 17 19 16;
+    --border: 49 53 44;
+    --input: 49 53 44;
+    --ring: 191 215 129;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    scroll-behavior: smooth;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  a,
+  button,
+  input,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+#hero::before {
+  content: '';
+  position: absolute;
+  inset: 4rem 0 0;
+  opacity: 0.42;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgb(var(--border) / 0.38) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(var(--border) / 0.38) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: linear-gradient(to bottom, transparent 3%, black 24%, transparent 92%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
