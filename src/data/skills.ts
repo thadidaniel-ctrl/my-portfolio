@@ -10,15 +10,7 @@ export const skillCategories: SkillCategory[] = [
     description: 'Languages used across coursework, open-source contributions, and personal projects.',
     skills: [
       { name: 'Python', level: 'known' },
-      { name: 'JavaScript', level: 'known' },
-      { name: 'TypeScript', level: 'known' },
       { name: 'C++', level: 'known' },
-      { name: 'Go', level: 'learning' },
-      { name: 'Rust', level: 'learning' },
-      { name: 'Java', level: 'learning' },
-      { name: 'Shell', level: 'known' },
-      { name: 'PHP', level: 'learning' },
-      { name: 'HTML', level: 'known' },
     ],
   },
   {

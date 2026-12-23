@@ -11,7 +11,7 @@ const aboutItems = [
   {
     title: 'Software Development',
     icon: Code,
-    text: 'Building software across Python, JavaScript, TypeScript, C++, and more. Committed to clean code, thoughtful architecture, and shipping projects that work.',
+    text: 'Building software with Python and C++. Committed to clean code, thoughtful architecture, and shipping projects that work.',
   },
   {
     title: 'Problem Solving',

@@ -12,10 +12,7 @@ const stats = [
   { label: 'Open-Source Contributions', value: 'Active', icon: GitBranch },
 ];
 
-const languages = [
-  'Python', 'JavaScript', 'TypeScript', 'Go', 'Rust', 'C++', 'Java', 'Shell', 'PHP', 'HTML',
-  'Jupyter Notebook', 'GDScript', 'TeX',
-];
+const languages = ['Python', 'C++'];
 
 const achievements = [
   { name: 'Quickdraw', description: 'Opened a PR quickly after an issue was created' },
