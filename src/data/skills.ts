@@ -46,7 +46,6 @@ export const skillCategories: SkillCategory[] = [
     name: 'Databases & Systems',
     description: 'Systems-level knowledge built through operating systems and networking study.',
     skills: [
-      { name: 'SQLite', level: 'learning' },
       { name: 'Operating Systems', level: 'learning' },
       { name: 'Computer Networks', level: 'learning' },
       { name: 'Git Version Control', level: 'known' },
