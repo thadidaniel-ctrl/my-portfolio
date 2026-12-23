@@ -49,7 +49,7 @@ export function About() {
                     </div>
                     <div>
                       <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">A little about me</p>
-                      <h3 className="text-xl font-semibold text-foreground">Daniel.</h3>
+                      <h3 className="text-xl font-semibold text-foreground">THADI DANIEL RATAN BABIU</h3>
                     </div>
                   </div>
                   <p className="text-muted-foreground text-sm leading-relaxed mb-6">

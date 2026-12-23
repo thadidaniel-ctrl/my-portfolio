@@ -1,6 +1,6 @@
 # daniel-portfolio
 
-Personal portfolio of **Thadi Daniel Ratan Babu (Daniel)** — Aspiring AI Engineer | Software Developer | Open-Source Contributor, based in Bengaluru.
+Personal portfolio of **THADI DANIEL RATAN BABIU** — Aspiring AI Engineer | Software Developer | Open-Source Contributor, based in Bengaluru.
 
 A premium, recruiter-ready developer portfolio built with a modern stack.
 
