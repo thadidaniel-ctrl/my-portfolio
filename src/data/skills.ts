@@ -17,10 +17,6 @@ export const skillCategories: SkillCategory[] = [
     name: 'Web Development',
     description: 'Frontend and full-stack web technologies applied in deployed projects.',
     skills: [
-      { name: 'React', level: 'known' },
-      { name: 'Vite', level: 'known' },
-      { name: 'Tailwind CSS', level: 'known' },
-      { name: 'Next.js', level: 'learning' },
       { name: 'Vercel', level: 'known' },
     ],
   },
