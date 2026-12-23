@@ -51,7 +51,7 @@ function Portfolio() {
             </button>
           </p>
           <p className="text-[10px] text-muted-foreground uppercase tracking-wider mt-4">
-            THADI DANIEL RATAN BABIU Portfolio
+            Daniel. Portfolio
           </p>
         </div>
       </footer>
@@ -62,7 +62,8 @@ function Portfolio() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Person',
-            name: 'THADI DANIEL RATAN BABIU',
+            name: 'Thadi Daniel Ratan Babu',
+            alternateName: 'Daniel',
             url: 'https://daniel-portfolio.vercel.app',
             image: 'https://daniel-portfolio.vercel.app/og-image.png',
             jobTitle: 'Aspiring AI Engineer | Software Developer | Open-Source Contributor',

@@ -36,7 +36,7 @@ export function Hero() {
             transition={{ duration: 0.55, delay: 0.12 }}
             className="mb-8 max-w-xl text-base leading-7 text-muted-foreground md:text-lg md:leading-8"
           >
-            I’m THADI DANIEL RATAN BABIU. I build practical software, contribute to open source, and learn
+            I’m Daniel. I build practical software, contribute to open source, and learn
             by exploring how language models work.
           </motion.p>
 

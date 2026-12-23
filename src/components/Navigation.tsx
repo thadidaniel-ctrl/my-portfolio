@@ -26,7 +26,7 @@ export function Navigation({ isOpen, setIsOpen }: NavProps) {
           <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-primary-foreground text-sm font-bold">
             D
           </div>
-          <span className="font-display font-semibold text-lg tracking-tight">THADI DANIEL RATAN BABIU</span>
+          <span className="font-display font-semibold text-lg tracking-tight">Daniel.</span>
         </div>
 
         <div className="hidden md:flex items-center gap-8 text-sm font-medium">
@@ -105,7 +105,7 @@ export function MobileMenu({
           <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-primary-foreground text-sm font-bold">
             D
           </div>
-          <span className="font-display font-semibold text-lg tracking-tight">THADI DANIEL RATAN BABIU</span>
+          <span className="font-display font-semibold text-lg tracking-tight">Daniel.</span>
         </div>
         <button
           onClick={() => setIsOpen(false)}
